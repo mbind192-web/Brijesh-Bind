@@ -1,8 +1,9 @@
 
 <!DOCTYPE html>
 <html lang="hi">
-<head>
-<meta charset="UTF-8">
+<head> 
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#1565c0"><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>National Public School</title>
 
@@ -85,7 +86,11 @@ footer {
 </style>
 </head>
 
-<body>
+<script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("./service-worker.js");
+}
+</script><body>
 
 <header>
   <div style="font-size:40px">🏫</div>
