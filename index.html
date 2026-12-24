@@ -181,7 +181,7 @@ const firebaseConfig = {
 const app = initializeApp(firebaseConfig);
 </script>
 <script>
-function showInfo(type) {
+window.showInfo = function(type) {
   const details = document.getElementById("details");
 
   const data = {
@@ -193,7 +193,7 @@ result: ["🏆 परीक्षा परिणाम", "परिणाम �
 gallery: ["📸 फोटो गैलरी", "फोटो जल्द उपलब्ध होंगी।"]
 };
 
-details.innerHTML = "<h2>" + data[type][0] + "</h2><p>" + data[type][1] + "</p>";
+};
   
 
             
