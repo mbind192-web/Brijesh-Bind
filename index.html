@@ -165,7 +165,21 @@ if ("serviceWorker" in navigator) {
 <p>© 2026 National Public School</p>
 <p>हमारा विद्यालय, हमारा गौरव</p>
 </footer>
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
 
+const firebaseConfig = {
+  apiKey: "AIzaSyA_PPu_WXbX2MXlS_rvY96QhNxpPjY_x8s",
+  authDomain: "national-public-school-a193c.firebaseapp.com",
+  projectId: "national-public-school-a193c",
+  storageBucket: "national-public-school-a193c.firebasestorage.app",
+  messagingSenderId: "632881505904",
+  appId: "1:632881505904:web:d5fccf93dde30ff28036b5",
+  measurementId: "G-6DNWWRPT03"
+};
+
+const app = initializeApp(firebaseConfig);
+</script>
 <script>
 function showInfo(type) {
   const details = document.getElementById("details");
@@ -175,3 +189,5 @@ function showInfo(type) {
     homework: ["📖 होमवर्क", "अभी कोई गृहकार्य उपलब्ध नहीं है।"],
     attendance: ["📝 उपस्थिति", "उपस्थिति की जानकारी जल्द उपलब्ध होगी।"],
     timetable: ["🕒 समय
+
+            
